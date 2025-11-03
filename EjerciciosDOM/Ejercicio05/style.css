@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --primary-color: black;
+  --secondary-color: whitesmoke;
+  --spacing: 20px;
+  --spacingtb: calc(var(--spacing) * 0.8);
+  --spacingmmvl: calc(var(--spacing) * 0.7);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: var(--spacing);
+  text-align: center;
+}
+header{
+  min-height: 200px;
+}
+main{
+  min-height: 400px;
+}
+h1 {
+  text-align: center;
+
+  font-size: 25px;
+}
+
+body ul {
+  padding: var(--spacing);
+  list-style: none;
+  
+}
+body li{
+  padding: var(--spacing);
+}
+
+footer {
+  padding: 10px;
+  text-align: center;
+  position: relative;
+  bottom: 0;
+}
+
+/* BREAKPOINTS */
+
+/* Small tablets and larger mobile devices (481px - 768px) */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+    padding: var(--spacingtb);
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+  h2 {
+    font-size: 2.3rem;
+  }
+}
+
+/* Tablets and small laptops (769px - 1024px) */
+@media (min-width: 769px) {
+  body {
+    font-size: 16px;
+    padding: var(--spacingmmvl);
+  }
+  h1 {
+    font-size: 3.2rem;
+  }
+  h2 {
+    font-size: 2.5rem;
+  }
+}
